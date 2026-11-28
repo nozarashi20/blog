@@ -1,4 +1,4 @@
-# Run from the sibling log-reader-tui project directory.
+# Run from the sibling log-reader-tui-demo project directory.
 Output ../blog/articles/symfony-tui/log-reader-session.gif
 
 Require php
