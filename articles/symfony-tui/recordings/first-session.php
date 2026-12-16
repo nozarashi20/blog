@@ -20,7 +20,6 @@ final class ReadLogCommand
         $keys = new Keybindings(['quit' => ['q', 'ctrl+c']]);
         $tui->addListener(static function (InputEvent $event) use ($tui, $keys): void {
             if ($keys->matches($event->getData(), 'quit')) {
-                $event->stopPropagation();
                 $tui->stop();
             }
         });
